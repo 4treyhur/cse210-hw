@@ -1,7 +1,7 @@
 using System;
 using System.Threading;
 
-// Clase base: contiene todo lo que comparten las actividades.
+// Base class: contains everything that the activities share.
 abstract class Activity
 {
     private string _name;
@@ -17,7 +17,7 @@ abstract class Activity
     protected string Name => _name;
     protected int Duration => _duration;
 
-    // Método plantilla: inicio -> actividad -> final
+    // Template method: start -> activity -> end
     public void Run()
     {
         DisplayStartingMessage();
@@ -26,7 +26,7 @@ abstract class Activity
         ActivityLog.Record(_name, _duration);
     }
 
-    // Cada actividad hija implementa su propio contenido.
+    // Each child activity implements its own content.
     protected abstract void RunActivity();
 
     private void DisplayStartingMessage()

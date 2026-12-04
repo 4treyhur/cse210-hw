@@ -1,7 +1,7 @@
 using System;
 using System.IO;
 
-// Guarda y lee un registro de actividades en un archivo de texto.
+// Save and read an activity log in a text file.
 static class ActivityLog
 {
     private const string FileName = "mindfulness_log.txt";

@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-// Elige textos al azar sin repetir ninguno hasta haberlos usado todos.
+// Select texts at random, without repeating any, until all of them have been used.
 class PromptPool
 {
     private List<string> _all;
